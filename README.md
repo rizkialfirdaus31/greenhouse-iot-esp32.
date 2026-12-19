@@ -24,7 +24,7 @@ Data sensor dapat dipantau melalui dashboard berbasis web menggunakan jaringan W
 | 1 | ESP32 DOIT DevKit V1 | 1 |
 | 2 | Sensor DHT22 | 1 |
 | 3 | Sensor LDR | 1 |
-| 4 | Modul Relay 5 Channel | 1 |
+| 4 | Modul Relay 5 Channel | 5 |
 | 5 | Kipas DC 12V | 1 |
 | 6 | Pompa Air DC 12V | 1 |
 | 7 | Lampu | 1 |
