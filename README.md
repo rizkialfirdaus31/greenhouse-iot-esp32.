@@ -99,3 +99,10 @@ Sistem pompa menggunakan kelembapan udara dari DHT22, bukan sensor kelembapan ta
 ## Lisensi
 
 Proyek ini dibagikan untuk tujuan pembelajaran, penelitian, dan pengembangan sistem Internet of Things (IoT).
+
+## Wiring Diagram
+
+Berikut merupakan skematik rangkaian
+Greenhouse IoT yang dirancang menggunakan EasyEDA.
+
+![Wiring Diagram](wiring_diagram.png)
