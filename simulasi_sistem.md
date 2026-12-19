@@ -28,8 +28,8 @@ Catatan: Kipas ON pada suhu ≥ 30°C dan OFF pada suhu ≤ 28°C. Nilai di anta
 |---|---:|---|
 | Terang | 3500 | OFF |
 | Sedang | 2200 | OFF |
-| Redup | 1500 | OFF |
-| Gelap | 500 | ON |
+| Redup | 1500 | ON REDUP |
+| Gelap | 800 | ON |
 | Sangat Gelap | 300 | ON |
 
 Catatan: Data ini menggunakan asumsi nilai ADC semakin kecil berarti semakin gelap. Ambang sebenarnya perlu disesuaikan dengan hasil pembacaan sensor.
