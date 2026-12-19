@@ -106,3 +106,20 @@ Berikut merupakan skematik rangkaian
 Greenhouse IoT yang dirancang menggunakan EasyEDA.
 
 ![Wiring Diagram](wiring_diagram.png)
+
+## Dokumentasi Dashboard Monitoring
+
+### 1. Tampilan Utama
+![Dashboard Utama](dashboard_01.png)
+
+### 2. Monitoring Sensor
+![Monitoring Sensor](dashboard_02.png)
+
+### 3. Status Aktuator
+![Status Aktuator](dashboard_03.png)
+
+### 4. Pengaturan Sistem
+![Pengaturan Sistem](dashboard_04.png)
+
+### 5. Pengaturan Sistem
+![Pengaturan Sistem](dashboard_05.png)
